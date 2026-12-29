@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # oeis-a395616-lean
 
 Standalone, zero-import Lean `4.37.1` certification that `a(n) > 0` for all
